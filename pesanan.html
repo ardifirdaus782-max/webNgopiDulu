@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pesanan - Ngopi Dulu</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="navbar"><div class="container nav-inner"><a href="index.html" class="logo">🫘 Ngopi<span>Dulu</span></a>
+<button id="menuBtn" class="menu-btn" aria-label="Menu">☰</button>
+<nav id="menu"><a href="index.html">Beranda</a><a href="menu.html">Menu</a><a href="pesanan.html" class="active">🛒 Pesanan <span id="badge" class="badge">0</span></a></nav></div></header>
+<main><section class="section"><div class="container"><h2>Pesanan Saya</h2><p class="sub">Atur jumlah pesanan, isi data diri, lalu checkout.</p>
+<div class="two"><article class="panel"><h3>Keranjang</h3><div id="isiKeranjang"></div>
+<div class="total">Total Pembayaran: <b id="total">Rp0</b></div></article>
+<article class="panel"><h3>Data Pelanggan</h3>
+<form id="formCheckout" novalidate>
+<label>Nama Pelanggan<input type="text" id="nama" placeholder="Nama lengkap"><small class="err" id="err-nama"></small></label>
+<label>Nomor HP<input type="tel" id="hp" placeholder="08123456789"><small class="err" id="err-hp"></small></label>
+<label>Tipe Pesanan<select id="tipe"><option value="">-- Pilih --</option><option>Makan di Tempat</option><option>Bawa Pulang</option></select><small class="err" id="err-tipe"></small></label>
+<label>Metode Bayar<select id="bayar"><option value="">-- Pilih --</option><option>Tunai</option><option>QRIS</option><option>Transfer</option></select><small class="err" id="err-bayar"></small></label>
+<button type="submit" class="btn">Checkout</button></form></article></div>
+<article id="struk" class="panel struk" style="display:none"></article>
+<article class="panel"><h3>Riwayat Transaksi</h3><div id="riwayat"></div></article>
+</div></section></main>
+<footer class="footer"><div class="container"><p><b>Ngopi Dulu</b> - Kopi lokal, cerita hangat</p><p>📍 Jl. Contoh No. 9, Serang, Banten | 🕗 Buka 09.00 - 23.00</p><p class="small">&copy; 2026 Ngopi Dulu - Proyek UAS Pemrograman Web 1</p></div></footer>
+<div id="toast" class="toast" style="display:none"></div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script></body></html>

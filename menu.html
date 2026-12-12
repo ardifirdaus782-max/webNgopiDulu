@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu - Ngopi Dulu</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="navbar"><div class="container nav-inner"><a href="index.html" class="logo">🫘 Ngopi<span>Dulu</span></a>
+<button id="menuBtn" class="menu-btn" aria-label="Menu">☰</button>
+<nav id="menu"><a href="index.html">Beranda</a><a href="menu.html" class="active">Menu</a><a href="pesanan.html">🛒 Pesanan <span id="badge" class="badge">0</span></a></nav></div></header>
+<main><section class="section"><div class="container"><h2>Daftar Menu</h2><p class="sub">Cari menu favoritmu, lalu tambahkan ke keranjang.</p>
+<div class="tools"><input type="search" id="cari" placeholder="🔍 Cari menu...">
+<div><button class="btn btn-sm filter on" data-kat="semua">Semua</button><button class="btn btn-sm filter" data-kat="Kopi">Kopi</button><button class="btn btn-sm filter" data-kat="Non-Kopi">Non-Kopi</button><button class="btn btn-sm filter" data-kat="Makanan">Makanan</button></div></div>
+<div id="daftarMenu" class="grid"></div><p id="kosong" class="center" style="display:none">Menu tidak ditemukan.</p></div></section></main>
+<footer class="footer"><div class="container"><p><b>Ngopi Dulu</b> - Kopi lokal, cerita hangat</p><p>📍 Jl. Contoh No. 9, Serang, Banten | 🕗 Buka 09.00 - 23.00</p><p class="small">&copy; 2026 Ngopi Dulu - Proyek UAS Pemrograman Web 1</p></div></footer>
+<div id="toast" class="toast" style="display:none"></div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script></body></html>
